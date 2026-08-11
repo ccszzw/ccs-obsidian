@@ -1,0 +1,11 @@
+# Obsidian 本库配置
+.obsidian/
+.claudian/
+copilot/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.tmp
+
+# 项目运行时产物由各子目录 .gitignore 管理
